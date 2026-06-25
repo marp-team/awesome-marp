@@ -68,6 +68,7 @@ A curated list of awesome things related to [Marp].
 - [Rosé Pine](https://github.com/rainbowflesh/Rose-Pine-For-Marp) - Marp themes using [Rosé Pine](https://rosepinetheme.com/) palettes.
 - [Wave](https://github.com/JuliusWiedemann/MarpThemeWave) - Marp theme with modern wave.
 - [HSMW](https://git.hs-mittweida.de/marp/marp-theme-hsmw) - Theme according to [HSMW](https://www.hs-mittweida.de/) CI for Marp.
+- [Serendipity](https://github.com/shiinayane/serendipity-for-marp) - A sober, layout-capable Marp theme, colored by the [Serendipity](https://www.michaelandreuzza.com/vscode/serendipity/) palette.
 - [Awesome Marp](https://github.com/favourhong/Awesome-Marp) - Marp theme set with many useful layouts. 🇨🇳
 - [marp-black-white](https://github.com/hyuunnn/marp-black-white) - A Marp theme using black and white. 🇰🇷
 - [marp-theme-academic](https://github.com/kaisugi/marp-theme-academic) - A Marp theme with Beamer-like academic style. 🇯🇵
