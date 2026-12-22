@@ -65,6 +65,7 @@ A curated list of awesome things related to [Marp].
 - [marpstyle](https://github.com/cunhapaulo/marpstyle) - The set of Marp themes, designed with simplicity and beauty as first class prerequisites.
 - [Neobeam](https://github.com/mikael-ros/neobeam) - A modern take on LaTeX beamer.
 - [Nord](https://github.com/mastern2k3/marpit-nord-theme) - A theme based on [Nord](https://www.nordtheme.com/) color palette.
+- [Overprint](https://github.com/vincentkoc/overprint/tree/36c1f525424bfeeff4e1a988ce7df103d004f53c/themes/marp) - A theme for data tables and benchmark reports with light and dark slides.
 - [Rosé Pine](https://github.com/rainbowflesh/Rose-Pine-For-Marp) - Marp themes using [Rosé Pine](https://rosepinetheme.com/) palettes.
 - [Wave](https://github.com/JuliusWiedemann/MarpThemeWave) - Marp theme with modern wave.
 - [HSMW](https://git.hs-mittweida.de/marp/marp-theme-hsmw) - Theme according to [HSMW](https://www.hs-mittweida.de/) CI for Marp.
